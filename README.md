@@ -24,6 +24,9 @@ MiniSQL es un experimento sencillo hecho en python para comprender mejor el back
 
 <img width="528" height="265" alt="image" src="https://github.com/user-attachments/assets/94cc7468-9e3b-4ba4-8589-6006b04e1540" />
 
+## Intención:
+* Servir como practica para memorizar los comandos de SQL desde un programa libre de internet, porque la verdad... a mí me costó 😄
+
 ## ¿Cómo lo uso?
 ### [CREATE TABLE]: Para crear una tabla, ingrese el comando, y responda al nombre de la Tabla y su contenido
 
