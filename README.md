@@ -15,12 +15,11 @@ MiniSQL es un experimento sencillo hecho en python para comprender mejor el back
 ## Características:
 * creación de tablas en forma de diccionarios de python.
 * Reconocimiento de comandos básicos como:
-- `CREATE TABLE X`
-- `INSERT INTO X Y`
-- `SHOW DATABASE`
-- `DELETE TABLE X`
-- `DELETE DATABASE`
-- `ADD COLUMNS` _en desarrollo_
+- `CREATE TABLE A (X,y)`
+- `INSERT INTO A (X,Y)`
+- `SHOW TABLES`
+- `DESCRIBE A`
+- `SELECT * FROM A` _en desarrollo_
 
 <img width="528" height="265" alt="image" src="https://github.com/user-attachments/assets/94cc7468-9e3b-4ba4-8589-6006b04e1540" />
 
@@ -30,13 +29,13 @@ MiniSQL es un experimento sencillo hecho en python para comprender mejor el back
 ## ¿Cómo lo uso?
 ### Ahora con esta actualización, ya es posible usar comandos como:
 
-CREATE TABLE usuarios (id, nombre, edad)
-INSERT INTO usuarios VALUES (1, "Ana", 28)
-INSERT INTO usuarios VALUES (2, "Luis", 34)
-SELECT * FROM usuarios
-SELECT nombre, edad FROM usuarios
-DESCRIBE usuarios
-SHOW TABLES
+- CREATE TABLE usuarios (id, nombre, edad)
+- INSERT INTO usuarios VALUES (1, "Ana", 28)
+- INSERT INTO usuarios VALUES (2, "Luis", 34)
+- SELECT * FROM usuarios
+- SELECT nombre, edad FROM usuarios
+- DESCRIBE usuarios
+- SHOW TABLES
 
 - `aún no admite WHERE como comando` _pero estoy trabajando en eso..._
 ---
