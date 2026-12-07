@@ -28,15 +28,21 @@ MiniSQL es un experimento sencillo hecho en python para comprender mejor el back
 * Servir como practica para memorizar los comandos de SQL desde un programa libre de internet, porque la verdad... a mí me costó 😄
 
 ## ¿Cómo lo uso?
-### [CREATE TABLE]: Para crear una tabla, ingrese el comando, y responda al nombre de la Tabla y su contenido
+### Ahora con esta actualización, ya es posible usar comandos como:
 
-### [DELETE TABLE]: Para eliminar una tabla, ingrese el comando seguida del nombre de la tabla a eliminar
+CREATE TABLE usuarios (id, nombre, edad)
+INSERT INTO usuarios VALUES (1, "Ana", 28)
+INSERT INTO usuarios VALUES (2, "Luis", 34)
+SELECT * FROM usuarios
+SELECT nombre, edad FROM usuarios
+DESCRIBE usuarios
+SHOW TABLES
 
-### [SHOW DATABASE]: Para ver la BD, solo ingrese el comando
+- `aún no admite WHERE como comando` _pero estoy trabajando en eso..._
 ---
 ## Métodos usados:
-* Guardado de archivos de diccionario en json.
-* Identificador de comandos usando recorrido por `index`en forma de `list`.
+* Guardado de datos `temporales` en diccionario.
+* librerías `csv` y `re` para la optimización de funciones.
 
 ---
 ## Próximas funciones:
