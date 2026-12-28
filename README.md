@@ -1,7 +1,7 @@
 # MiniSQL
 Un simple simulador de SQL hecho en python
 ---
-MiniSQL es un experimento sencillo hecho en python para comprender mejor el backend de un SQL real.
+MiniSQL es un experimento sencillo hecho en python para familiarizarse con el lenguaje SQL real sin necesidad de romper nada ;).
 
 > NOTA🚧: Aún en construcción...
 
@@ -12,16 +12,9 @@ MiniSQL es un experimento sencillo hecho en python para comprender mejor el back
 * Claude (Como apoyo en dudas)
 
 ---
-## Características:
-* creación de tablas en forma de diccionarios de python.
-* Reconocimiento de comandos básicos como:
-- `CREATE TABLE A (X,y)`
-- `INSERT INTO A (X,Y)`
-- `SHOW TABLES`
-- `DESCRIBE A`
-- `SELECT * FROM A` _en desarrollo_
 
-<img width="528" height="265" alt="image" src="https://github.com/user-attachments/assets/94cc7468-9e3b-4ba4-8589-6006b04e1540" />
+<img width="719" height="556" alt="image" src="https://github.com/user-attachments/assets/1a299505-f0b6-4ab8-8eb5-a89194ee623f" />
+
 
 ## Intención:
 * Servir como practica para memorizar los comandos de SQL desde un programa libre de internet, porque la verdad... a mí me costó 😄
@@ -47,6 +40,6 @@ MiniSQL es un experimento sencillo hecho en python para comprender mejor el back
 ## Próximas funciones:
 * Expansión para capacidad de más comandos.
 * Mejoras en el manejo de errores.
-* Cuando el programa ya esté completo, sustituirlo por el método escalable.
+* Cuando el programa ya esté completo, sustituirlo por un método escalable.
 ---
-### Hecho con emoción, disciplina y muchas ganas de aprender😁.
+### Hecho con emoción, disciplina y muchas ganas de aprender y ayudar😁.
